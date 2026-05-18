@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51b7bf1fa3a737c48841afa382dc4ed2, type: 3}
+  m_Name: Madeira
+  m_EditorClassIdentifier: 
+  type: 0
+  displayName: Madeira
+  description: "Um peda\xE7o consideravelmente grande, mas tamanho n\xE3o \xE9 tudo,
+    neh?"
+  icon: {fileID: 0}
+  uiColor: {r: 0.3490566, g: 0.1992257, b: 0.1992257, a: 1}
+  requiredTool: 0
+  baseMaxCapacity: 1000

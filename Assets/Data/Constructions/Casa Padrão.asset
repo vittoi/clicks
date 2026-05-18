@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79bef16ee643abd4fb0140402d8568a3, type: 3}
+  m_Name: "Casa Padr\xE3o"
+  m_EditorClassIdentifier: 
+  type: 0
+  buildingName: Casa
+  description: "Casas comum acomoda 3 cidad\xE3os"
+  icon: {fileID: 0}
+  prefab: {fileID: 613773888938204940, guid: 779a402c0bace1b46879fb600b1978a5, type: 3}
+  isUnlocked: 1
+  buildTime: 5
+  costs:
+  - type: 0
+    amount: 20
+  - type: 1
+    amount: 10
+  maxWorkers: 1
+  productionType: 0
+  productionRate: 1
+  productionInterval: 5
+  residentCapacity: 3

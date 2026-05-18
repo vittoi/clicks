@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79bef16ee643abd4fb0140402d8568a3, type: 3}
+  m_Name: Bau Basico
+  m_EditorClassIdentifier: 
+  type: 3
+  buildingName: "Ba\xFA b\xE1sico"
+  description: "Armazena at\xE9 100 de um recurso especifico"
+  icon: {fileID: 0}
+  prefab: {fileID: 6792823229288448023, guid: 95ecc9ce77fa2fe40b3bebbfaee3d522, type: 3}
+  isUnlocked: 1
+  buildTime: 5
+  costs:
+  - type: 0
+    amount: 5
+  - type: 1
+    amount: 5
+  maxWorkers: 2
+  tool: {fileID: 11400000, guid: 24073c95d950fa447ac6abc7398238c3, type: 2}
+  capacityPerWorker: 50
+  capacity: 100
+  residentCapacity: 5

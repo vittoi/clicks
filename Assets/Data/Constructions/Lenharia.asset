@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79bef16ee643abd4fb0140402d8568a3, type: 3}
+  m_Name: Lenharia
+  m_EditorClassIdentifier: 
+  type: 1
+  buildingName: Lenhador
+  description: "Leva 1 lenhador com vc para expedi\xE7\xF5es"
+  icon: {fileID: 0}
+  prefab: {fileID: 613773888938204940, guid: d6c39d0aa83cf844798af9e2be440562, type: 3}
+  isUnlocked: 1
+  buildTime: 5
+  costs:
+  - type: 0
+    amount: 5
+  - type: 1
+    amount: 5
+  maxWorkers: 1
+  tool: {fileID: 11400000, guid: 24073c95d950fa447ac6abc7398238c3, type: 2}
+  capacityPerWorker: 20
+  residentCapacity: 5
